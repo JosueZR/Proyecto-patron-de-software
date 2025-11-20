@@ -1,0 +1,98 @@
+[
+    {
+        "id": "0fee920d-200e-4aaa-bff9-32a136f7ba5c",
+        "tipo": "general",
+        "paciente": "Ana Torres",
+        "fecha": "2025-06-02 12:00",
+        "doctor": "Dra. López",
+        "creada_en": "2025-11-20T12:56:22.330340"
+    },
+    {
+        "id": "b7d419e5-2d49-45b7-9ece-ca86f743947d",
+        "tipo": "especialidad",
+        "paciente": "María Ruiz",
+        "fecha": "2025-05-21 09:00",
+        "doctor": "Dr. Gómez",
+        "creada_en": "2025-11-20T12:56:22.339358"
+    },
+    {
+        "id": "acf3fc79-57b4-4d2a-a1bb-51ccab092d6f",
+        "tipo": "control",
+        "paciente": "Pedro Santos",
+        "fecha": "2025-05-22 11:00",
+        "doctor": "Médico de Control",
+        "creada_en": "2025-11-20T12:56:22.343859"
+    },
+    {
+        "id": "66c07fe8-4f70-4ad6-88b2-d802de0ded7c",
+        "tipo": "general",
+        "paciente": "Ana Torres",
+        "fecha": "2025-06-02 12:00",
+        "doctor": "Dra. López",
+        "creada_en": "2025-11-20T12:56:30.149200"
+    },
+    {
+        "id": "b062ad15-56ac-460f-b814-1a14c1c88772",
+        "tipo": "especialidad",
+        "paciente": "María Ruiz",
+        "fecha": "2025-05-21 09:00",
+        "doctor": "Dr. Gómez",
+        "creada_en": "2025-11-20T12:56:30.154432"
+    },
+    {
+        "id": "fbd3702e-e253-4246-9141-311ed929265f",
+        "tipo": "control",
+        "paciente": "Pedro Santos",
+        "fecha": "2025-05-22 11:00",
+        "doctor": "Médico de Control",
+        "creada_en": "2025-11-20T12:56:30.158732"
+    },
+    {
+        "id": "69eefba1-ab1b-4dad-9945-f29ce1c96de2",
+        "tipo": "general",
+        "paciente": "Ana Torres",
+        "fecha": "2025-06-02 12:00",
+        "doctor": "Dra. López",
+        "creada_en": "2025-11-20T13:02:07.648060"
+    },
+    {
+        "id": "87b168ac-cec1-4e58-b702-914e0453a221",
+        "tipo": "especialidad",
+        "paciente": "María Ruiz",
+        "fecha": "2025-05-21 09:00",
+        "doctor": "Dr. Gómez",
+        "creada_en": "2025-11-20T13:02:07.656683"
+    },
+    {
+        "id": "70e4f814-6c4d-4a43-85e6-fbb404973cdf",
+        "tipo": "control",
+        "paciente": "Pedro Santos",
+        "fecha": "2025-05-22 11:00",
+        "doctor": "Médico de Control",
+        "creada_en": "2025-11-20T13:02:07.661794"
+    },
+    {
+        "id": "0407c57c-1f3f-4ba7-aef8-72410d9f792e",
+        "tipo": "general",
+        "paciente": "Ana Torres",
+        "fecha": "2025-06-02 12:00",
+        "doctor": "Dra. López",
+        "creada_en": "2025-11-20T13:04:29.514671"
+    },
+    {
+        "id": "47f08d1f-e6d4-4e2d-ba09-1fbac20ba57e",
+        "tipo": "especialidad",
+        "paciente": "María Ruiz",
+        "fecha": "2025-05-21 09:00",
+        "doctor": "Dr. Gómez",
+        "creada_en": "2025-11-20T13:04:29.521683"
+    },
+    {
+        "id": "58d7d127-1df3-4758-928c-60b27626c8a0",
+        "tipo": "control",
+        "paciente": "Pedro Santos",
+        "fecha": "2025-05-22 11:00",
+        "doctor": "Médico de Control",
+        "creada_en": "2025-11-20T13:04:29.525682"
+    }
+]
